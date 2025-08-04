@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assignment</title>
+  <link rel="stylesheet" href="../Stylesheets/style.css" />
+</head>
+<body>
+
+  <header>
+    <h1> Fetched User Data</h1>
+    <div class="actions">
+      <input type="number" id="user-search" placeholder="Search by ID (1-10)" />
+      <button id="search-btn">Search</button>
+      <button id="theme-toggle">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <h2>Users</h2>
+    <div id="users-container" class="user-wrapper"></div>
+  </main>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../Scripts/script.js"></script>
+</body>
+</html>

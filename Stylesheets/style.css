@@ -1,0 +1,85 @@
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+  --card: #f2f2f2;
+}
+
+body.dark {
+  --bg: #1e1e1e;
+  --text: #ffffff;
+  --card: #2b2b2b;
+}
+
+
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+#theme-toggle{
+  padding: 10px 20px;
+  background-color: var(--card);
+  color: var(--text);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#search-btn{
+  padding: 10px 20px;
+  background-color: #0daaf3;
+  color: var(--text);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+
+}
+
+.user-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.user-card {
+   background-color: var(--card);
+  padding: 1rem;
+  border-radius: 20px 3px;
+  
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+    
+  
+}
+
+.user-card:hover{
+    transform: scale(1.04);
+
+}
+
+
+
+.user-card h3 {
+  margin-top: 0;
+}
+
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#user-search {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 160px;
+}
